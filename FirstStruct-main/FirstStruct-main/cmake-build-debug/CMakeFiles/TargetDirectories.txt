@@ -1,0 +1,3 @@
+C:/Users/Stephen/Desktop/FirstStruct-main/FirstStruct-main/cmake-build-debug/CMakeFiles/FirstStruct.dir
+C:/Users/Stephen/Desktop/FirstStruct-main/FirstStruct-main/cmake-build-debug/CMakeFiles/edit_cache.dir
+C:/Users/Stephen/Desktop/FirstStruct-main/FirstStruct-main/cmake-build-debug/CMakeFiles/rebuild_cache.dir
